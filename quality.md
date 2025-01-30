@@ -194,7 +194,8 @@ graph TD
 
 Advanced approach without formatting:
 
-```mermaidgraph TD
+```mermaid
+graph TD
     A[ISO/IEC 25010<br>Software Quality]
 
     subgraph "Functional Suitability"
