@@ -191,3 +191,64 @@ graph TD
     style AE fill:#6699ff
     style AF fill:#6699ff
 ```
+
+Advanced approach without formatting:
+
+```mermaidgraph TD
+    A[ISO/IEC 25010<br>Software Quality]
+
+    subgraph "Functional Suitability"
+        A --> B(Functional<br>Completeness)
+        A --> C(Functional<br>Correctness)
+        A --> D(Functional<br>Appropriateness)
+    end
+
+    subgraph "Performance Efficiency"
+        A --> E(Time Behaviour)
+        A --> F(Resource<br>Utilization)
+        A --> G(Capacity)
+    end
+
+    subgraph "Compatibility"
+        A --> H(Co-existence)
+        A --> I(Interoperability)
+    end
+
+    subgraph "Usability"
+        A --> J(Appropriateness<br>Recognizability)
+        A --> K(Learnability)
+        A --> L(Operability)
+        A --> M(User Error<br>Protection)
+        A --> N(User Interface<br>Aesthetics)
+        A --> O(Accessibility)
+    end
+
+    subgraph "Reliability"
+        A --> P(Maturity)
+        A --> Q(Availability)
+        A --> R(Fault Tolerance)
+        A --> S(Recoverability)
+    end
+
+    subgraph "Security"
+        A --> T(Confidentiality)
+        A --> U(Integrity)
+        A --> V(Non-repudiation)
+        A --> W(Accountability)
+        A --> X(Authenticity)
+    end
+
+    subgraph "Maintainability"
+        A --> Y(Modularity)
+        A --> Z(Reusability)
+        A --> AA(Analysability)
+        A --> AB(Modifiability)
+        A --> AC(Testability)
+    end
+
+    subgraph "Portability"
+        A --> AD(Adaptability)
+        A --> AE(Installability)
+        A --> AF(Replaceability)
+    end
+```
