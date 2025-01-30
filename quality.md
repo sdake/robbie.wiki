@@ -89,6 +89,91 @@ mindmap
       Installability<br>- Can be successfully installed/uninstalled
       Replaceability<br>- Can replace another product for<br>same purpose in same environment
 ```
+
+# Linked map:
+
+mindmap
+  root((ISO/IEC 25010<br>Software Quality))
+    Functional Suitability
+      ::link(#functional-suitability)
+      Functional Completeness
+        ::link(#functional-completeness)
+      Functional Correctness
+        ::link(#functional-correctness)
+      Functional Appropriateness
+        ::link(#functional-appropriateness)
+    Performance Efficiency
+      ::link(#performance-efficiency)
+      Time Behaviour
+        ::link(#time-behaviour)
+      Resource Utilization
+        ::link(#resource-utilization)
+      Capacity
+        ::link(#capacity)
+    Compatibility
+      ::link(#compatibility)
+      Co-existence
+        ::link(#co-existence)
+      Interoperability
+        ::link(#interoperability)
+    Usability
+      ::link(#usability)
+      Appropriateness Recognizability
+        ::link(#appropriateness-recognizability)
+      Learnability
+        ::link(#learnability)
+      Operability
+        ::link(#operability)
+      User Error Protection
+        ::link(#user-error-protection)
+      User Interface Aesthetics
+        ::link(#user-interface-aesthetics)
+      Accessibility
+        ::link(#accessibility)
+    Reliability
+      ::link(#reliability)
+      Maturity
+        ::link(#maturity)
+      Availability
+        ::link(#availability)
+      Fault Tolerance
+        ::link(#fault-tolerance)
+      Recoverability
+        ::link(#recoverability)
+    Security
+      ::link(#security)
+      Confidentiality
+        ::link(#confidentiality)
+      Integrity
+        ::link(#integrity)
+      Non-repudiation
+        ::link(#non-repudiation)
+      Accountability
+        ::link(#accountability)
+      Authenticity
+        ::link(#authenticity)
+    Maintainability
+      ::link(#maintainability)
+      Modularity
+        ::link(#modularity)
+      Reusability
+        ::link(#reusability)
+      Analysability
+        ::link(#analysability)
+      Modifiability
+        ::link(#modifiability)
+      Testability
+        ::link(#testability)
+    Portability
+      ::link(#portability)
+      Adaptability
+        ::link(#adaptability)
+      Installability
+        ::link(#installability)
+      Replaceability
+        ::link(#replaceability)
+```
+
 Quadrant chart:
 
 ```mermaid
