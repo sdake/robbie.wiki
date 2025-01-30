@@ -90,8 +90,9 @@ mindmap
       Replaceability<br>- Can replace another product for<br>same purpose in same environment
 ```
 
-# Linked map:
+# Linked ISO 25010
 
+```mermaid
 mindmap
   root((ISO/IEC 25010<br>Software Quality))
     Functional Suitability
