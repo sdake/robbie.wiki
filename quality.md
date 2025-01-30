@@ -44,6 +44,51 @@ mindmap
       Replaceability
 ```
 
+Detailed properties of software quality:
+
+```mermaid
+mindmap
+  root((ISO/IEC 25010<br>Software Quality))
+    Functional Suitability
+      Functional Completeness<br>- Extent to which functions<br>cover all tasks and objectives
+      Functional Correctness<br>- Correct results with<br>needed precision
+      Functional Appropriateness<br>- Functions facilitate<br>task accomplishment
+    Performance Efficiency
+      Time Behaviour<br>- Response/processing times<br>and throughput rates
+      Resource Utilization<br>- Amounts and types of<br>resources used
+      Capacity<br>- Maximum parameter limits
+    Compatibility
+      Co-existence<br>- Functions efficiently in shared<br>environment without impacting others
+      Interoperability<br>- Ability to exchange and use<br>information with other systems
+    Usability
+      Appropriateness Recognizability<br>- Users can recognize if<br>appropriate for their needs
+      Learnability<br>- Ease of learning to use
+      Operability<br>- Ease of operation and control
+      User Error Protection<br>- System protects users<br>against errors
+      User Interface Aesthetics<br>- Pleasing and satisfying UI
+      Accessibility<br>- Usable by people with widest<br>range of characteristics
+    Reliability
+      Maturity<br>- Meets needs for reliability<br>under normal operation
+      Availability<br>- Operational and accessible<br>when required
+      Fault Tolerance<br>- Operates as intended despite<br>hardware/software faults
+      Recoverability<br>- Recovers data and re-establishes<br>state after interruption/failure
+    Security
+      Confidentiality<br>- Data accessible only to<br>authorized users
+      Integrity<br>- Prevents unauthorized access to<br>or modification of data/programs
+      Non-repudiation<br>- Actions can be proven to<br>have taken place
+      Accountability<br>- Actions can be traced<br>uniquely to an entity
+      Authenticity<br>- Identity of subject/resource<br>can be proven
+    Maintainability
+      Modularity<br>- Change to one component has<br>minimal impact on others
+      Reusability<br>- Asset can be used in more<br>than one system
+      Analysability<br>- Easy to assess impact of change,<br>diagnose deficiencies, identify parts to modify
+      Modifiability<br>- Can be modified without<br>introducing defects
+      Testability<br>- Easy to establish test criteria<br>and perform tests
+    Portability
+      Adaptability<br>- Can be adapted for different<br>hardware/software environments
+      Installability<br>- Can be successfully installed/uninstalled
+      Replaceability<br>- Can replace another product for<br>same purpose in same environment
+```
 Quadrant chart:
 
 ```mermaid
