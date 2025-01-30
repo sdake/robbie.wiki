@@ -44,14 +44,14 @@ mindmap
       Replaceability
 ```
 
-Detailed properties of software quality:
+# Detailed properties of software quality:
 
 ```mermaid
 mindmap
   root((ISO/IEC 25010<br>Software Quality))
     Functional Suitability
-      Functional Completeness<br>- Extent to which functions<br>cover all tasks and objectives
-      Functional Correctness<br>- Correct results with<br>needed precision
+      Functional Completeness - Extent to which functions<br>cover all tasks and objectives
+      Functional Correctness - Correct results with<br>needed precision
       Functional Appropriateness<br>- Functions facilitate<br>task accomplishment
     Performance Efficiency
       Time Behaviour<br>- Response/processing times<br>and throughput rates
