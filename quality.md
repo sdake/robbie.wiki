@@ -389,7 +389,7 @@ TD:
 
 ```mermaid
 graph TD
-    A[Software Quality Characteristics - ISO/IEC 25010]
+    A[Software Quality Characteristics]
     A --> B(Functional Suitability)
     A --> C(Performance Efficiency)
     A --> D(Compatibility)
