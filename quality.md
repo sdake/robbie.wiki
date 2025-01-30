@@ -493,3 +493,129 @@ graph TD
     I3(Replaceability<br>- Can replace another product for<br>same purpose in same environment)
     end
 ```
+
+# Flowchart
+
+```mermaid
+graph TD
+    A[Software product quality<br>(ISO/IEC 25000)]
+    A --> B(Functionality<br>suitability)
+    A --> C(Performance<br>efficiency)
+    A --> D(Compatibility)
+    A --> E(Usability)
+    A --> F(Reliability)
+    A --> G(Security)
+    A --> H(Maintainability)
+    A --> I(Portability)
+
+    B --> B1(Functional<br>completeness)
+    B --> B2(Functional<br>correctness)
+    B --> B3(Functional<br>appropriateness)
+
+    C --> C1(Time behavior)
+    C --> C2(Resource<br>utilization)
+    C --> C3(Capacity)
+
+    D --> D1(Co-existence)
+    D --> D2(Interoperability)
+
+    E --> E1(Appropriateness<br>recognisability)
+    E --> E2(Learnability)
+    E --> E3(Operability)
+    E --> E4(User interface<br>aesthetics)
+    E --> E5(Accessibility)
+
+    F --> F1(Maturity)
+    F --> F2(Availability)
+    F --> F3(Fault tolerance)
+    F --> F4(Recoverability)
+
+    G --> G1(Confidentiality)
+    G --> G2(Integrity)
+    G --> G3(Non-repudiation)
+    G --> G4(Accountability)
+    G --> G5(Authenticity)
+
+    H --> H1(Modularity)
+    H --> H2(Reusability)
+    H --> H3(Analysability)
+    H --> H4(Modifiability)
+    H --> H5(Testability)
+
+    I --> I1(Adaptability)
+    I --> I2(Installability)
+    I --> I3(Replaceability)
+```
+
+# ISO 25010 Software Quality Model Details
+
+## Functional Suitability
+
+**Definition:** Degree to which a product or system provides functions that meet stated and implied needs when used under specified conditions.
+
+*   **Functional Completeness:** Degree to which the set of functions covers all the specified tasks and user objectives.
+*   **Functional Correctness:** Degree to which a product or system provides the correct results with the needed degree of precision.
+*   **Functional Appropriateness:** Degree to which the functions facilitate the accomplishment of specified tasks and objectives.
+
+## Performance Efficiency
+
+**Definition:** Performance relative to the amount of resources used under stated conditions.
+
+*   **Time Behaviour:** Degree to which the response and processing times and throughput rates of a product or system, when performing its functions, meet requirements.
+*   **Resource Utilization:** Degree to which the amounts and types of resources used by a product or system, when performing its functions, meet requirements.
+*   **Capacity:** Degree to which the maximum limits of a product or system parameter meet requirements.
+
+## Compatibility
+
+**Definition:** Degree to which a product, system, or component can exchange information with other products, systems, or components, and/or perform its required functions, while sharing the same hardware or software environment.
+
+*   **Co-existence:** Degree to which a product can perform its required functions efficiently while sharing a common environment and resources with other products, without detrimental impact on any other product.
+*   **Interoperability:** Degree to which two or more systems, products, or components can exchange information and use the information that has been exchanged.
+
+## Usability
+
+**Definition:** Degree to which a product or system can be used by specified users to achieve specified goals with effectiveness, efficiency, and satisfaction in a specified context of use.
+
+*   **Appropriateness Recognizability:** Degree to which users can recognize whether a product or system is appropriate for their needs.
+*   **Learnability:** Degree to which a product or system can be used by specified users to achieve specified goals of learning to use the product or system with effectiveness, efficiency, freedom from risk, and satisfaction in a specified context of use.
+*   **Operability:** Degree to which a product or system has attributes that make it easy to operate and control.
+*   **User Error Protection:** Degree to which a system protects users against making errors.
+*   **User Interface Aesthetics:** Degree to which a user interface enables pleasing and satisfying interaction for the user.
+*   **Accessibility:** Degree to which a product or system can be used by people with the widest range of characteristics and capabilities to achieve a specified goal in a specified context of use.
+
+## Reliability
+
+**Definition:** Degree to which a system, product, or component performs specified functions under specified conditions for a specified period of time.
+
+*   **Maturity:** Degree to which a system, product, or component meets needs for reliability under normal operation.
+*   **Availability:** Degree to which a system, product, or component is operational and accessible when required for use.
+*   **Fault Tolerance:** Degree to which a system, product, or component operates as intended despite the presence of hardware or software faults.
+*   **Recoverability:** Degree to which, in the event of an interruption or a failure, a product or system can recover the data directly affected and re-establish the desired state of the system.
+
+## Security
+
+**Definition:** Degree to which a product or system protects information and data so that persons or other products or systems have the degree of data access appropriate to their types and levels of authorization.
+
+*   **Confidentiality:** Degree to which a product or system ensures that data are accessible only to those authorized to have access.
+*   **Integrity:** Degree to which a system, product, or component prevents unauthorized access to, or modification of, computer programs or data.
+*   **Non-repudiation:** Degree to which actions or events can be proven to have taken place, so that the events or actions cannot be repudiated later.
+*   **Accountability:** Degree to which the actions of an entity can be traced uniquely to the entity.
+*   **Authenticity:** Degree to which the identity of a subject or resource can be proved to be the one claimed.
+
+## Maintainability
+
+**Definition:** Degree of effectiveness and efficiency with which a product or system can be modified by the intended maintainers.
+
+*   **Modularity:** Degree to which a system or computer program is composed of discrete components such that a change to one component has minimal impact on other components.
+*   **Reusability:** Degree to which an asset can be used in more than one system, or in building other assets.
+*   **Analysability:** Degree of effectiveness and efficiency with which it is possible to assess the impact on a product or system of an intended change to one or more of its parts, or to diagnose a product for deficiencies or causes of failures, or to identify parts to be modified.
+*   **Modifiability:** Degree to which a product or system can be effectively and efficiently modified without introducing defects or degrading existing product quality.
+*   **Testability:** Degree of effectiveness and efficiency with which test criteria can be established for a system, product, or component and tests can be performed to determine whether those criteria have been met.
+
+## Portability
+
+**Definition:** Degree of effectiveness and efficiency with which a system, product, or component can be transferred from one hardware, software, or other operational or usage environment to another.
+
+*   **Adaptability:** Degree to which a product or system can effectively and efficiently be adapted for different or evolving hardware, software, or other operational or usage environments.
+*   **Installability:** Degree of effectiveness and efficiency with which a product or system can be successfully installed and/or uninstalled in a specified environment.
+*   **Replaceability:** Degree to which a product can replace another specified software product for the same purpose in the same environment.
