@@ -80,7 +80,7 @@ requirementDiagram
         id: 1
         text: ISO/IEC 25010 Software Quality Characteristics.
         risk: Medium
-        verifymethod: Review
+
     }
 
     element FunctionalSuitability {
